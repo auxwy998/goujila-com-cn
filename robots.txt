@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /dl/
+Disallow: /generate_articles.py
+
+Sitemap: https://goujila.com.cn/sitemap.xml

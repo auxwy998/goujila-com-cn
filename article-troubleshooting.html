@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>狗急加速器常见问题排查手册 - 狗急加速器</title>
+<meta name="description" content="连接失败、速度慢、闪退怎么办？一文汇总狗急加速器常见问题及解决方案。">
+<meta name="keywords" content="狗急加速器常见问题,加速器故障排查,狗急加速器连不上">
+<link rel="canonical" href="https://goujila.com.cn/article-troubleshooting.html">
+<link rel="alternate" hreflang="zh-CN" href="https://goujila.com.cn/article-troubleshooting.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="狗急加速器常见问题排查手册 - 狗急加速器">
+<meta property="og:description" content="连接失败、速度慢、闪退怎么办？一文汇总狗急加速器常见问题及解决方案。">
+<meta property="og:url" content="https://goujila.com.cn/article-troubleshooting.html">
+<meta property="og:site_name" content="狗急加速器">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="狗急加速器常见问题排查手册 - 狗急加速器">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%231e3a5f'/><path d='M8 16l6-8v5h4v-5l6 8-6 8v-5h-4v5z' fill='%2310b981'/></svg>">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"狗急加速器常见问题排查手册","description":"连接失败、速度慢、闪退怎么办？一文汇总狗急加速器常见问题及解决方案。","url":"https://goujila.com.cn/article-troubleshooting.html","publisher":{"@type":"Organization","name":"狗急加速器","url":"https://goujila.com.cn"},"datePublished":"2026-06-22"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://goujila.com.cn/"},{"@type":"ListItem","position":2,"name":"使用教程","item":"https://goujila.com.cn/articles.html"},{"@type":"ListItem","position":3,"name":"狗急加速器常见问题排查手册","item":"https://goujila.com.cn/article-troubleshooting.html"}]}</script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;color:#333;line-height:1.7;background:#f8fafc}a{color:#10b981;text-decoration:none;transition:color .2s}a:hover{color:#059669}img{max-width:100%;height:auto;display:block;object-fit:cover}.container{max-width:900px;margin:0 auto;padding:0 20px}
+.nav{position:fixed;top:0;left:0;right:0;z-index:1000;background:rgba(30,58,95,.97);backdrop-filter:blur(10px);border-bottom:1px solid rgba(16,185,129,.2)}.nav-inner{display:flex;align-items:center;justify-content:space-between;height:64px;max-width:1200px;margin:0 auto;padding:0 20px}.nav-logo{display:flex;align-items:center;gap:8px;color:#fff;font-size:20px;font-weight:700}.nav-logo svg{width:32px;height:32px}.nav-menu{display:flex;gap:32px;list-style:none}.nav-menu a{color:rgba(255,255,255,.85);font-size:15px}.nav-menu a:hover{color:#10b981}.nav-cta{display:inline-flex;align-items:center;gap:6px;background:#10b981;color:#fff;padding:8px 20px;border-radius:8px;font-size:14px;font-weight:600}.nav-cta:hover{background:#059669;color:#fff}.nav-mobile-btn{display:none;background:none;border:none;color:#fff;font-size:24px;cursor:pointer}
+.page-header{padding:100px 0 30px;background:linear-gradient(135deg,#1e3a5f,#0f2744);color:#fff}.breadcrumb{font-size:14px;color:rgba(255,255,255,.6);margin-bottom:12px}.breadcrumb a{color:rgba(255,255,255,.7)}.breadcrumb a:hover{color:#10b981}
+.article-content{padding:50px 0;background:#fff}.article-content h1{font-size:28px;font-weight:800;color:#1e3a5f;margin-bottom:16px;line-height:1.4}.article-content h2{font-size:22px;font-weight:700;color:#1e3a5f;margin:36px 0 16px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}.article-content p{font-size:16px;color:#475569;margin-bottom:18px;line-height:1.9}.article-content strong{color:#1e3a5f}
+.article-cta{margin:50px 0;padding:36px;background:linear-gradient(135deg,#f0fdf4,#ecfdf5);border-radius:16px;text-align:center;border:1px solid rgba(16,185,129,.2)}.article-cta h3{font-size:20px;font-weight:700;color:#1e3a5f;margin-bottom:8px}.article-cta p{font-size:15px;color:#64748b;margin-bottom:20px}.article-cta .btn-primary{display:inline-flex;align-items:center;gap:8px;background:#10b981;color:#fff;padding:12px 28px;border-radius:10px;font-size:15px;font-weight:700;transition:all .2s;box-shadow:0 4px 20px rgba(16,185,129,.35)}.article-cta .btn-primary:hover{background:#059669;color:#fff;transform:translateY(-2px)}
+.related{padding:50px 0;border-top:1px solid #e2e8f0}.related h3{font-size:20px;font-weight:700;color:#1e3a5f;margin-bottom:24px}.related-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.related-item{background:#f8fafc;border-radius:12px;padding:20px;border:1px solid #e2e8f0;transition:all .2s}.related-item:hover{border-color:#10b981;transform:translateY(-2px)}.related-item h4{font-size:15px;font-weight:600;color:#1e3a5f;margin-bottom:6px;line-height:1.4}.related-item p{font-size:13px;color:#94a3b8}
+.footer{background:#1e3a5f;color:rgba(255,255,255,.7);padding:40px 0}.footer-inner{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:20px}.footer-copy{font-size:14px}.footer-links{display:flex;gap:24px}.footer-links a{color:rgba(255,255,255,.6);font-size:14px}.footer-links a:hover{color:#10b981}
+@media(max-width:768px){.nav-menu{display:none;position:fixed;top:64px;left:0;right:0;background:rgba(30,58,95,.98);flex-direction:column;padding:20px;gap:16px}.nav-mobile-btn{display:block}.article-content h1{font-size:22px}.article-content h2{font-size:18px}.related-grid{grid-template-columns:1fr}}
+@media(max-width:1024px){.related-grid{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+<nav class="nav"><div class="nav-inner"><a href="/" class="nav-logo"><svg viewBox="0 0 32 32" fill="none"><rect width="32" height="32" rx="6" fill="#10b981"/><path d="M8 16l6-8v5h4v-5l6 8-6 8v-5h-4v5z" fill="#fff"/></svg>狗急加速器</a><ul class="nav-menu" id="navMenu"><li><a href="/">首页</a></li><li><a href="/#features">核心功能</a></li><li><a href="/#faq">常见问题</a></li><li><a href="articles.html">使用教程</a></li><li><a href="download.html" class="nav-cta"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>免费下载</a></li></ul><button class="nav-mobile-btn" id="navBtn" aria-label="菜单">&#9776;</button></div></nav>
+
+<section class="page-header"><div class="container"><div class="breadcrumb"><a href="/">首页</a> &gt; <a href="articles.html">使用教程</a> &gt; 狗急加速器常见问题排查手册</div></div></section>
+
+<section class="article-content"><div class="container">
+<h1>狗急加速器常见问题排查手册：连接失败/速度慢/闪退全解决</h1>
+<p>用加速器难免遇到各种问题，连接失败、速度变慢、APP闪退这些情况很多人都碰到过。这篇手册把狗急加速器最常见的问题和解决方法整理在一起，遇到问题先来这里查，大部分都能自己解决。</p>
+
+<h2>连接失败</h2>
+<p>连接失败是最常见的问题，原因有好几种：</p>
+<p><strong>原因一：节点负载过高</strong>。高峰期某些热门节点可能满载，导致新连接被拒绝。解决方法：换一个节点试试，选负载低或者延迟稍高但空闲的节点。</p>
+<p><strong>原因二：防火墙拦截</strong>。企业网络或学校网络可能有防火墙阻止VPN连接。Windows用户检查Windows防火墙设置，把狗急加速器加入白名单。Mac用户检查"系统设置"-"网络"-"防火墙"。如果是公司网络限制，你可能需要联系IT部门放行。</p>
+<p><strong>原因三：网络不稳定</strong>。本地网络波动导致连接中断。先测试一下不开加速器时网络是否正常，如果本地网络就有问题先解决本地网络。网络恢复后重试连接。</p>
+<p><strong>原因四：软件版本过旧</strong>。旧版本可能存在已修复的连接bug。检查是否有更新，狗急加速器一般会自动提示更新，也可以在设置里手动检查。</p>
+
+<h2>速度慢</h2>
+<p>连接成功但速度不理想，可能的原因：</p>
+<p><strong>节点选得不对</strong>。这是最常见的原因。参考我之前写的节点选择攻略，选延迟低、负载低的节点。不同节点的速度差异可以很大，多试几个找到最合适的。</p>
+<p><strong>高峰期带宽不足</strong>。免费版在高峰期有带宽限制和排队机制，速度会比平峰期低。如果是高峰期慢，可以换个时段或者升级付费版。</p>
+<p><strong>本地网络带宽不够</strong>。加速器优化的是线路，不能增加你的物理带宽。如果你的宽带上行只有5Mbps，加速后也不会超过5Mbps。先测一下本地网络速度，确认瓶颈在哪里。</p>
+<p><strong>加速了不需要加速的流量</strong>。如果你用了全局模式而不是智能分流，所有流量都走加速线路，包括本来就不需要加速的国内流量，这会浪费带宽。建议开启智能分流模式。</p>
+
+<h2>APP闪退</h2>
+<p><strong>Windows闪退</strong>：以管理员身份运行试试；检查是否有杀毒软件误杀，添加白名单；卸载重装最新版本。</p>
+<p><strong>Mac闪退</strong>：Apple Silicon芯片用户确认用的是v5.0以上版本；尝试在"显示简介"中勾选"使用Rosetta"；检查macOS是否有更新。</p>
+<p><strong>手机闪退</strong>：iOS用户确认VPN权限已正确配置；Android用户关闭省电模式并允许自启动；清除APP缓存后重试。</p>
+
+<h2>加速后无法上网</h2>
+<p>偶尔会遇到加速后所有网络都不通的情况，这通常是DNS或路由配置问题。解决方法：先断开加速，确认本地网络正常；重新连接加速器，让它重新配置路由；如果还不行，重启APP再试。Mac用户检查"系统设置"-"网络"里VPN配置是否正常。</p>
+
+<h2>特定应用加速无效</h2>
+<p>有些应用可能不在狗急加速器的默认加速列表里，需要在APP内手动添加。在加速模式里选择"自定义"，然后添加应用的进程名或域名。不确定怎么添加的，联系客服帮你看，付费版7x24小时在线，免费版发邮件也行。</p>
+
+<h2>什么时候该联系客服</h2>
+<p>如果以上方法都试过还是解决不了，就该找客服了。联系客服前准备好这些信息：你的操作系统版本、狗急加速器版本号、问题出现的具体时间和频率、你尝试过的解决方法。信息越详细客服排查越快。</p>
+
+<p>大多数问题都能通过切换节点、重启APP或检查权限来解决。狗急加速器的稳定性整体还不错，出问题多半是环境因素导致的，按手册排查基本都能搞定。实在解决不了也别硬撑，联系客服是最快的办法。</p>
+<div class="article-cta">
+<h3>立即下载狗急加速器</h3>
+<p>全球专线加速，游戏影音办公一键畅连，免费版即可体验</p>
+<a href="download.html" class="btn-primary">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+免费下载
+</a>
+</div>
+</div></section>
+
+<section class="related"><div class="container">
+<h3>相关推荐</h3>
+<div class="related-grid">
+<div class="related-item"><a href="article-how-to-use.html"><h4>狗急加速器怎么用 - 新手完整教程</h4><p>从下载安装到一键加速，手把手教你使用狗急加速器，零基础也能轻松上手，详细图文步骤。</p></a></div>
+<div class="related-item"><a href="article-mac-tutorial.html"><h4>狗急加速器Mac版下载安装教程</h4><p>Mac用户专属教程，从下载dmg到配置完成，图文详解狗急加速器macOS版安装步骤。</p></a></div>
+<div class="related-item"><a href="article-node-selection.html"><h4>狗急加速器节点怎么选最优</h4><p>节点选择直接影响加速效果，本文详解狗急加速器节点选择策略和优化技巧。</p></a></div>
+
+</div>
+</div></section>
+
+<footer class="footer"><div class="container footer-inner"><div class="footer-copy">&copy; 2026 狗急加速器 goujila.com.cn 版权所有</div><div class="footer-links"><a href="privacy-policy.html">隐私政策</a><a href="terms-of-service.html">用户协议</a><a href="cookie-policy.html">Cookie政策</a></div></div></footer>
+
+<script>document.getElementById('navBtn').addEventListener('click',function(){document.getElementById('navMenu').classList.toggle('open')});</script>
+</body>
+</html>
