@@ -181,5 +181,5 @@ document.getElementById('navBtn').addEventListener('click',function(){document.g
 document.querySelectorAll('.dl-faq-q').forEach(function(q){q.addEventListener('click',function(){var item=this.parentElement;var wasActive=item.classList.contains('active');document.querySelectorAll('.dl-faq-item').forEach(function(i){i.classList.remove('active')});if(!wasActive)item.classList.add('active')})});
 function detectOS(){var ua=navigator.userAgent;var el=document.getElementById('windows');if(ua.indexOf('Mac')>-1)el=document.getElementById('mac');else if(ua.indexOf('Android')>-1)el=document.getElementById('android');else if(ua.indexOf('iPhone')>-1||ua.indexOf('iPad')>-1)el=document.getElementById('ios');if(el){el.scrollIntoView({behavior:'smooth',block:'center'});el.classList.add('active');setTimeout(function(){el.querySelector('.platform-btn').click()},600)}}
 </script>
-</body>
+<script charset="UTF-8" id="LA_COLLECT" src="//sdk.51.la/js-sdk-pro.min.js"></script><script>LA.init({id:"3QUwC9rjrTJBw3Nf",ck:"3QUwC9rjrTJBw3Nf"})</script></body>
 </html>

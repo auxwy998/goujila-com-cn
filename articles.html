@@ -36,5 +36,5 @@
 document.getElementById('navBtn').addEventListener('click',function(){document.getElementById('navMenu').classList.toggle('open')});
 fetch('articles.json').then(function(r){return r.json()}).then(function(data){var grid=document.getElementById('articlesGrid');var html='';data.forEach(function(a){html+='<div class="article-card"><div class="article-thumb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14,2 14,8 20,8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div><div class="article-body"><h2><a href="article-'+a.slug+'.html">'+a.title+'</a></h2><p class="article-excerpt">'+a.excerpt+'</p><span class="article-date">'+a.date+'</span></div></div>'});grid.innerHTML=html});
 </script>
-</body>
+<script charset="UTF-8" id="LA_COLLECT" src="//sdk.51.la/js-sdk-pro.min.js"></script><script>LA.init({id:"3QUwC9rjrTJBw3Nf",ck:"3QUwC9rjrTJBw3Nf"})</script></body>
 </html>
